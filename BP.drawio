@@ -126,8 +126,9 @@
           </mxCell>
         </UserObject>
         <UserObject label="Similarity search" mermaidId="e:R-&gt;K#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=block;startSize=8;endArrow=block;endSize=8;strokeWidth=1.5;fontColor=#304961;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#cccccc;fontFamily=Recursive;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0;targetPerimeterSpacing=4;sourcePerimeterSpacing=4;" mermaidBaseValue="Similarity search" id="bpb48xFvdHalQvutwDL4-18">
-          <mxCell edge="1" parent="bpb48xFvdHalQvutwDL4-1" source="bpb48xFvdHalQvutwDL4-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=block;startSize=8;endArrow=block;endSize=8;strokeWidth=1.5;fontColor=#304961;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=14;labelBackgroundColor=#cccccc;fontFamily=Recursive;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0;targetPerimeterSpacing=4;sourcePerimeterSpacing=4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="bpb48xFvdHalQvutwDL4-10">
-            <mxGeometry relative="1" as="geometry">
+          <mxCell edge="1" parent="bpb48xFvdHalQvutwDL4-1" source="bpb48xFvdHalQvutwDL4-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=block;startSize=8;endArrow=block;endSize=8;strokeWidth=1.5;fontColor=#304961;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=14;labelBackgroundColor=#F0F0F0;fontFamily=Recursive;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0;targetPerimeterSpacing=4;sourcePerimeterSpacing=4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="bpb48xFvdHalQvutwDL4-10">
+            <mxGeometry relative="1" x="0.0141" as="geometry">
+              <mxPoint as="offset" />
               <Array as="points" />
             </mxGeometry>
           </mxCell>
